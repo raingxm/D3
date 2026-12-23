@@ -5,6 +5,7 @@
 This repository contains the code for the paper **"D3: Training-Free AI-Generated Video Detection Using Second-Order Features"** (accepted at ICCV 2025) by Chende Zheng, Ruiqi Suo, Chenhao Lin, Zhengyu Zhao, Le Yang, Shuai Liu, Minghui Yang, Cong Wang, and Chao Shen.
 
 ## Table of Contents
+- [Single-video HTTP API](service/README.md)
 - [Environment Setup](#environment-setup)
 - [Dataset Preparation and Preprocessing](#dataset-preparation-and-preprocessing)
 - [Inference](#inference)

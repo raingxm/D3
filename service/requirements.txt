@@ -1,0 +1,13 @@
+# GPU inference dependencies used by the upstream model and video preprocessor.
+torch==2.8.0
+torchvision==0.23.0
+timm==1.0.20
+transformers==4.57.0
+numpy==2.2.6
+albumentations==2.0.8
+opencv-python-headless==4.12.0.88
+pandas==2.3.3
+
+fastapi==0.168.4
+uvicorn==0.58.0
+python-multipart==0.0.37
